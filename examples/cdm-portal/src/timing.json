@@ -1,0 +1,86 @@
+{
+  "fps": 30,
+  "totalFrames": 1800,
+  "scenes": [
+    {
+      "id": "scene1",
+      "name": "The Chaos",
+      "text": "Six apps. Forty unread emails. And a missed room change\u2014five minutes before class.",
+      "from": 0,
+      "duration": 195,
+      "voDurationFrames": 174,
+      "voDurationSec": 5.784,
+      "audioFile": "audio/scene1.mp3"
+    },
+    {
+      "id": "scene2",
+      "name": "Meet CDM Portal",
+      "text": "Your campus moves fast. Your school portal shouldn't hold you back. Meet CDM Portal.",
+      "from": 195,
+      "duration": 181,
+      "voDurationFrames": 157,
+      "voDurationSec": 5.208,
+      "audioFile": "audio/scene2.mp3"
+    },
+    {
+      "id": "scene3",
+      "name": "Live Schedule",
+      "text": "Everything starts in your pocket. Open CDM Portal for a live schedule\u2014with instant room updates before you even leave.",
+      "from": 376,
+      "duration": 220,
+      "voDurationFrames": 199,
+      "voDurationSec": 6.624,
+      "audioFile": "audio/scene3.mp3"
+    },
+    {
+      "id": "scene4",
+      "name": "Grades & Progress",
+      "text": "Tap into real-time grades, attendance streaks, and upcoming deadlines\u2014keeping students ahead and parents effortlessly informed.",
+      "from": 596,
+      "duration": 243,
+      "voDurationFrames": 222,
+      "voDurationSec": 7.368,
+      "audioFile": "audio/scene4.mp3"
+    },
+    {
+      "id": "scene5",
+      "name": "One-Tap Pass & Tuition",
+      "text": "Skip the registrar line. Digital campus ID, one-tap tuition clearance, and verified receipts\u2014done in four seconds.",
+      "from": 839,
+      "duration": 250,
+      "voDurationFrames": 229,
+      "voDurationSec": 7.608,
+      "audioFile": "audio/scene5.mp3"
+    },
+    {
+      "id": "scene6",
+      "name": "Campus Connect",
+      "text": "Message faculty directly, RSVP to campus events, and get critical announcements the moment they happen.",
+      "from": 1089,
+      "duration": 214,
+      "voDurationFrames": 193,
+      "voDurationSec": 6.408,
+      "audioFile": "audio/scene6.mp3"
+    },
+    {
+      "id": "scene7",
+      "name": "Proven Impact",
+      "text": "Trusted by forty-two campuses. Ninety-four percent faster clearance. Twelve hours saved per student every semester.",
+      "from": 1303,
+      "duration": 246,
+      "voDurationFrames": 223,
+      "voDurationSec": 7.416,
+      "audioFile": "audio/scene7.mp3"
+    },
+    {
+      "id": "scene8",
+      "name": "Finale CTA",
+      "text": "Every class. Every grade. One pocket. CDM Portal. Download free today.",
+      "from": 1549,
+      "duration": 251,
+      "voDurationFrames": 173,
+      "voDurationSec": 5.736,
+      "audioFile": "audio/scene8.mp3"
+    }
+  ]
+}

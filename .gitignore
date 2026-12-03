@@ -1,0 +1,9 @@
+node_modules/
+.tools/
+.skills/
+out/stills/
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
