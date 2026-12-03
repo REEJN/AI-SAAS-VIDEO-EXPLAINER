@@ -14,6 +14,8 @@ https://github.com/REEJN/AI-SAAS-VIDEO-EXPLAINER/raw/main/examples/cdm-portal/ou
 
 > **Direct Video File:** [`examples/cdm-portal/out/cdm-portal-explainer.mp4`](./examples/cdm-portal/out/cdm-portal-explainer.mp4) (`60.0s` · `1920×1080` · `30fps` · `H.264 + AAC` · `33.5 MB`)
 
+VIDEO LINK: https://streamable.com/w03f9h
+
 ### Full 60-Second Storyboard Contact Sheet
 ![CDM PORTAL 60s Storyboard Contact Sheet](./examples/cdm-portal/out/contact-sheet.jpg)
 
